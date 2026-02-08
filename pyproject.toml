@@ -3,11 +3,11 @@ requires = ["setuptools>=64.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "nautex"
+name = "iflow-mcp_hmldns-nautex"
 version = "0.3.3"
 description = "Nautex AI MCP server that works as Product and Project manager for coding agents"
 readme = "README.md"
-requires-python = ">=3.10,<3.11"
+requires-python = ">=3.10"
 license = "MIT"
 authors = [
     {name = "Ivan Makarov", email = "ivan@nautex.ai"}
@@ -17,6 +17,7 @@ classifiers = [
     "Intended Audience :: Developers",
     "Environment :: Console",
     "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
     "Topic :: Software Development :: Code Generators",
     "Topic :: Utilities",
     "Operating System :: Microsoft :: Windows",
@@ -47,7 +48,7 @@ dev = [
 ]
 
 [project.scripts]
-nautex = "nautex.cli:main"
+iflow-mcp_hmldns-nautex = "nautex.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/hmldns/nautex"
@@ -63,7 +64,7 @@ where = ["src"]
 
 [tool.black]
 line-length = 88
-target-version = ['py310']
+target-version = ['py310', 'py311']
 include = '\.pyi?$'
 extend-exclude = '''
 /(
